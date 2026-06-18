@@ -89,8 +89,7 @@ This project analyzes **6,600+ student records with 20 variables** to identify t
 ```
 ├── data/                # Raw & processed datasets  
 ├── notebooks/           # Jupyter notebooks (analysis)  
-├── visualizations/      # Charts & plots  
-├── src/                 # Scripts (optional)  
+├── visualizations/      # Charts & plots   
 ├── README.md  
 ```
 
